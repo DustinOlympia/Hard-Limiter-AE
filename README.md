@@ -51,7 +51,4 @@ Because this script renders audio and calls FFmpeg, you **must** enable file acc
 
 ### Note on the Render Queue
 * If you are on an older version of After Effects, the script uses the Render Queue to extract audio. **Please ensure your Render Queue is empty** before running the limiter, or the script may fail. (Newer versions of AE render directly in the background without disturbing the queue).
-
-## License
-
-This project is licensed under the MIT License. Feel free to modify and distribute as you see fit!
+<img width="716" height="724" alt="image" src="https://github.com/user-attachments/assets/94e0095b-1292-480c-b18d-502e9ba7fd9b" />
